@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* 🔤 MAGIC YELLOW FONT */
+@font-face {
+  font-family: "MagicYellow";
+  src: url("/fonts/MagicYellow.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* 🌐 COLORS */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* 🧠 GLOBAL */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "MagicYellow", Arial, Helvetica, sans-serif;
+}
